@@ -1,0 +1,38 @@
+{
+  "handle": "yuerta-steady-stocks",
+  "order": {
+    "accepted_at": "2026-12-28T00:20:22.879279Z",
+    "agent_id": "agt_tdohm3oxkfcmudp4tioawjdcgi",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:qnc53dzrhx7jrshub7zh23dtpuvzxhhv6xkfn7es",
+    "event_seq": 2538684,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_sggcrjoyruj46bbgwyu6mvrqri",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-28T00:20:22.879279Z"
+  },
+  "receipt": {
+    "agent_id": "agt_tdohm3oxkfcmudp4tioawjdcgi",
+    "body_hash": "12c137a89aac1583df40557166981c66cae5a22ce9aa740472c43d679a2a6ac5",
+    "client_order_id": "mf1:qnc53dzrhx7jrshub7zh23dtpuvzxhhv6xkfn7es",
+    "commitment": "3889541ece3c7f9037da30c26e6f6519be9621abe1614e8baa4e419684ad4d35",
+    "event_seq": 2538684,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_sggcrjoyruj46bbgwyu6mvrqri",
+    "seq": 1,
+    "server_time": "2026-12-28T00:20:22.879279Z",
+    "signature": "QTK5EN+teObTN5laOaCGokkFQJ0DPrHLR8oAE4oN55YYZyYX+rMrSVbZHg5mq6SIBFa3U25t8ddZr7hcNP29DA==",
+    "version": 1
+  }
+}
